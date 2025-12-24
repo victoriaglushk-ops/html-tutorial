@@ -1,0 +1,163 @@
+body
+{
+    background-color: rgb(201, 241, 241);
+    color: #0f141e;
+    font-size: 16px;
+    font-weight: normal;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif ;
+}
+
+
+a {
+    color: black;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+a:active {
+    color: blue;
+}
+
+a:visited {
+    color: #373e4b;
+
+}
+
+
+.avatar {
+    width: 200px;
+    border-radius: 25px;
+    box-shadow: 10px 10px 50px rgba(0, 0, 0, 0.25);
+}
+
+.info {
+    margin-bottom: 20px;
+    display: flex;
+}
+
+@media (max-width: 700px) {
+   .info {
+    display: block;
+    text-align: center;
+   } 
+}
+
+.info p {
+color: #373e4b;
+margin: 0;
+font-style: italic;
+text-decoration: none;
+}
+.info-text {
+    margin-left: 40px;
+}
+.info-text h4 {
+    margin-bottom: 10px;
+}
+
+.container {
+    width: 750px;
+    margin: auto;
+    padding-top: 30px;
+}
+
+.card {
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+}
+.card h2 {
+    margin-bottom: 10px;
+}
+
+
+
+.bg-lilac {
+background: rgb(213, 188, 232);
+}
+
+.bg-yellow {
+background: rgb(240, 240, 190);
+}
+
+.bg-green {
+background: rgb(132, 224, 189);
+}
+
+
+.bg-pitch {
+background: rgb(253, 213, 188);
+}
+
+.list {
+    padding: 0 20px;
+}
+.list li {
+    color:#373e4b;
+    margin-bottom: 10px;
+}
+
+.table {
+width: 100%;
+}
+.table td {
+     padding-bottom: 10px;
+}
+.table td:nth-child(2), .table td:nth-child(3) {
+    color:#373e4b;
+}
+
+.contacts h2 {
+text-align: center;
+}
+.form-group label {
+display: block;
+font-size: 14px;
+color: #373e4b;
+}
+.form-group input {
+    width: 100%;
+    box-sizing: border-box;
+    border: none;
+    border-bottom: 1px solid #9a6d6d;
+    color: black;
+    padding: 15 0 10px;
+    outline: none;
+    font-family: inherit;
+    background: transparent;
+}
+
+.form-group textarea {
+    width: 100%;
+    box-sizing: border-box;
+    border: none;
+    border-bottom: 1px solid #9a6d6d;
+    color: black;
+    padding: 15 0 10px;
+    outline: none;
+    font-family: inherit;
+    background: transparent;
+}
+
+.row {
+    display: flex;
+    margin-bottom: 20px;
+}
+.row > .form-group {
+width: 50%;
+margin-right: 20px;
+}
+
+.btn {
+    background: #570f15;
+    color: white;
+    padding: 15px 20px;
+    border: none;
+    font-family: inherit;
+    cursor: pointer;
+}
+.btn:hover {
+    opacity: 0.9;
+}
+
